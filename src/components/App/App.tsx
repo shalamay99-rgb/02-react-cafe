@@ -39,11 +39,11 @@ export default function App() {
       {totalVotes > 0 ? (
         <VoteStats
           votes={votes}
-          total={totalVotes}
+          totalVotes={totalVotes}
           positiveRate={positiveRate}
         />
       ) : (
-        <Notification messege="No feedback yet" />
+        <Notification message="No feedback yet" />
       )}
     </div>
   );
