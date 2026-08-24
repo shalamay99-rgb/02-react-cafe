@@ -1,7 +1,7 @@
-interface notificationProps {
-    massege: string;
+interface NotificationProps {
+    messege: string;
 }
 
-export default function Notification({massege}: NotificationProps) {
-    return <p>{massege}</p>;
+export default function Notification({messege}: NotificationProps) {
+    return <p>{messege}</p>;
 }

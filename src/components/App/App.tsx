@@ -43,7 +43,7 @@ export default function App() {
           positiveRate={positiveRate}
         />
       ) : (
-        <Notification massege="No feedback yet" />
+        <Notification messege="No feedback yet" />
       )}
     </div>
   );
